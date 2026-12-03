@@ -474,7 +474,7 @@ class AffineWarpingOperator3D(LinearOperator):
             co_y,
             co_z
         ):
-        diff_sx, diff_sy, diff_sz = self._derivative_scale(x, diff_x, diff_y, co_x, co_y).T
+        diff_sx, diff_sy, diff_sz = self._derivative_scale(x, diff_x, diff_y, diff_z, co_x, co_y, co_z).T
         diff_s = diff_sx + diff_sy + diff_sz
         return diff_s.reshape((-1, 1))
 
